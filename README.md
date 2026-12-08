@@ -13,7 +13,7 @@ Essa é ma API Rest mockada, utilizando json-server e JWT.
 
 ```bash
 $ npm install
-$ npm run start-auth
+$ npm run start-authtes
 ```
 ## 🛠️ Como se registrar?
 
